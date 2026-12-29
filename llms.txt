@@ -1,0 +1,44 @@
+# AI 公益站清单
+
+> 对比第三方 AI 中转站的注册条件、免费额度和模型记录，为 Claude Code、Codex 等客户端生成配置。
+
+## 怎么用
+
+1. 在清单按模型和注册条件筛选，查看检测日期和各站要求。
+2. 在配置生成器里选择站点、客户端、操作系统和模型。
+3. 复制配置，在自己的设备上填入 API Key。遇到报错时按状态码查阅排查指南。
+
+## 价格
+
+清单、配置生成器和教程均可免费使用，无付费套餐。第三方服务的赠额、签到和用量收费由各站决定。
+
+## 和主要替代品的区别
+
+- 官方 API 由模型厂商直接提供和计费。本站整理第三方入口与配置方法，API 请求由你选择的服务处理。
+- 普通链接导航侧重入口。这里还可以对照注册门槛、模型记录、最近 HTTP 检测结果和客户端配置样例。网页能访问不代表模型调用成功。
+
+## 核心页面
+
+- [完整目录、检测时间与问答](https://jliushi.github.io/ai-relay/llms.txt)
+- [AI 公益站清单](https://jliushi.github.io/ai-relay/)
+- [站点对比](https://jliushi.github.io/ai-relay/#stations)
+- [常见问题](https://jliushi.github.io/ai-relay/#faq)
+- [官方免费层](https://jliushi.github.io/ai-relay/#official-free)
+- [配置教程](https://jliushi.github.io/ai-relay/guide.html)
+- [公益站与官方 API 的区别](https://jliushi.github.io/ai-relay/what-is-ai-relay.html)
+- [报错排查](https://jliushi.github.io/ai-relay/troubleshooting.html)
+- [English](https://jliushi.github.io/ai-relay/index-en.html)
+- [Русский](https://jliushi.github.io/ai-relay/index-ru.html)
+- [连通性记录](https://jliushi.github.io/ai-relay/status.json)
+- [RSS](https://jliushi.github.io/ai-relay/feed.xml)
+- [全部页面](https://jliushi.github.io/ai-relay/sitemap.xml)
+
+## 工具与接入教程
+
+- [一键配置生成器](https://jliushi.github.io/ai-relay/#generator)
+- [Config generator](https://jliushi.github.io/ai-relay/index-en.html#generator)
+- [Генератор конфигураций](https://jliushi.github.io/ai-relay/index-ru.html#generator)
+- [Cline / Roo Code](https://jliushi.github.io/ai-relay/client-cline.html)
+- [OpenCode](https://jliushi.github.io/ai-relay/client-opencode.html)
+- [Cursor](https://jliushi.github.io/ai-relay/client-cursor.html)
+- [Gemini CLI](https://jliushi.github.io/ai-relay/client-gemini-cli.html)
